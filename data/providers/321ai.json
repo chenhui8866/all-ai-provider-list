@@ -1,0 +1,12 @@
+{
+  "name": "321AI",
+  "slug": "321ai",
+  "category": "Aggregator",
+  "website": "https://321ai.cc",
+  "api_base_url": "https://321ai.cc/v1",
+  "popular_models": ["gpt-6.1-sol", "deepseek-v4.1-flash-1017"],
+  "env_variable": "AI321_API_KEY",
+  "openai_compatible": true,
+  "notes": "LLM API marketplace where multiple suppliers quote the same model; OpenAI-compatible and Anthropic Messages endpoints, failed requests are not billed per the public site.",
+  "models": ["gpt-6.1-sol", "deepseek-v4.1-flash-1017"]
+}
