@@ -1,0 +1,12 @@
+{
+  "name": "PupAPI",
+  "slug": "pupapi",
+  "category": "Aggregator",
+  "website": "https://pupapi.com",
+  "api_base_url": "https://pupapi.com/api/v1",
+  "popular_models": ["openai/gpt-5.4", "deepseek-v4-flash"],
+  "env_variable": "PUPAPI_API_KEY",
+  "openai_compatible": true,
+  "notes": "LLM API aggregation service supporting OpenAI Chat Completions/Responses, Anthropic Messages and Google Gemini protocols, with integration guides for coding tools.",
+  "models": ["openai/gpt-5.4", "deepseek-v4-flash"]
+}
