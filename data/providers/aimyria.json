@@ -1,0 +1,12 @@
+{
+  "name": "Aimyria",
+  "slug": "aimyria",
+  "category": "Aggregator",
+  "website": "https://aimyria.com",
+  "api_base_url": "https://aimyria.com/v1",
+  "popular_models": ["deepseek-v4.1-flash", "gpt-6-sol"],
+  "env_variable": "AIMYRIA_API_KEY",
+  "openai_compatible": true,
+  "notes": "Independent LLM API relay with OpenAI-compatible and Anthropic Messages endpoints; per-model multipliers are listed in the public catalog.",
+  "models": ["deepseek-v4.1-flash", "gpt-6-sol"]
+}
